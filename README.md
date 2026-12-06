@@ -137,14 +137,6 @@ Me interesa continuar avanzando hacia el desarrollo full-stack, mejorar mis habi
 
 ---
 
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=zakkdruzer&theme=tokyo-night&hide_border=true&area=true" alt="Gráfico de actividad de GitHub" />
-</p>
-
----
-
 ## 🌐 Conecta conmigo
 
 <p align="center">
