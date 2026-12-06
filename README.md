@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=42B883&center=true&vCenter=true&width=650&lines=Frontend+Developer+en+formaci%C3%B3n;Construyendo+con+Vue.js;Aprendiendo+JavaScript+%26+TypeScript;Cada+proyecto+es+una+nueva+habilidad" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=42B883&center=true&vCenter=true&width=650&lines=Frontend+Developer+Trainee;Construyendo+con+Vue.js;Aprendiendo+JavaScript+%26+TypeScript;Cada+proyecto+es+una+nueva+habilidad" alt="Typing SVG" />
 </p>
 
 <p align="center">
